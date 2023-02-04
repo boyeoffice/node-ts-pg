@@ -5,8 +5,6 @@ jspm_packages
 # Serverless directories
 .serverless
 
-.vscode
-.env
-.env.test
 dist
 dbdata
+config.bat
